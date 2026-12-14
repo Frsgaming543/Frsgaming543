@@ -23,7 +23,7 @@
 
 ---
 
-## 👋 Tentang Saya
+## Tentang Saya
 
 - 🔭 Saat ini sedang mengerjakan **nama proyek kamu**
 - 🌱 Sedang belajar **teknologi yang sedang kamu pelajari**
@@ -33,7 +33,7 @@
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,php,mysql,git,github,vscode,figma&theme=dark" alt="tech stack" />
@@ -43,7 +43,7 @@
 
 ---
 
-## 📊 Statistik GitHub
+## Statistik GitHub
 
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Frsgaming543&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats" />
@@ -56,7 +56,7 @@
 
 ---
 
-## 🚀 Proyek Unggulan
+## Proyek Unggulan
 
 <div align="center">
 
@@ -70,7 +70,7 @@
 
 ---
 
-## 🐍 Grafik Kontribusi
+## Grafik Kontribusi
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Frsgaming543&theme=tokyo-night&hide_border=true&area=true" alt="activity graph" width="100%" />
@@ -78,13 +78,13 @@
 
 ---
 
-## 🤝 Mari Terhubung
+## Mari Terhubung
 
 <div align="center">
-  <a href="https://linkedin.com/in/Frsgaming543"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://instagram.com/Frsgaming543"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="mailto:email@kamu.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://portfolio-kamu.com"><img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/muhammad-farez-nabil-chosy-276043314/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.instagram.com/class_programmerr/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="mailto:frsgaming589@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://mhmmdfareznabilchosy.vercel.app"><img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 </div>
 
 <!-- ===== FOOTER ===== -->
