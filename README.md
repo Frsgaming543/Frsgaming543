@@ -2,7 +2,7 @@
 
 <!-- ===== BANNER ===== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Halo%2C%20Saya%20NAMA%20KAMU&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Problem%20Solver%20%7C%20Lifelong%20Learner&descAlignY=58&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Halo%2C%20Saya%20Muhammad%20Farez%20Nabil%20Chosy&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Problem%20Solver%20%7C%20Lifelong%20Learner&descAlignY=58&descSize=16" width="100%" />
 </div>
 
 <!-- ===== TEKS KETIK ANIMASI ===== -->
