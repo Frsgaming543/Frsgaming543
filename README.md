@@ -70,10 +70,11 @@
 
 ---
 
-## Grafik Kontribusi
-
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Frsgaming543&theme=tokyo-night&hide_border=true&area=true" alt="activity graph" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Frsgaming543/Frsgaming543/output/snake-dark.svg">
+    <img alt="Animasi kontribusi GitHub" src="https://raw.githubusercontent.com/Frsgaming543/Frsgaming543/output/snake.svg">
+  </picture>
 </div>
 
 ---
