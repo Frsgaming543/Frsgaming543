@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portofolio</title>
+  <meta name="description" content="Profil, aktivitas GitHub, dan proyek terbaru saya.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👋</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: { paper: '#F3F1FF', ink: '#1E1B4B', blue: '#2F6BFF', sun: '#FFD23F', pink: '#FF8FB8' },
+          fontFamily: {
+            display: ['"Bricolage Grotesque"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace']
+          },
+          boxShadow: { hard: '6px 6px 0 #1E1B4B', hardsm: '3px 3px 0 #1E1B4B' }
+        }
+      }
+    }
+  </script>
+  <style>
+    a:focus-visible { outline: 3px solid #2F6BFF; outline-offset: 3px; }
+    ::selection { background: #FFD23F; color: #1E1B4B; }
+  </style>
+</head>
+
+<body class="bg-paper text-ink font-display font-medium antialiased">
+
+  <header class="max-w-5xl mx-auto px-5 py-6 flex items-center justify-between">
+    <span id="brand" class="font-extrabold text-lg"></span>
+    <nav class="flex gap-5 text-base font-extrabold">
+      <a href="#aktivitas" class="hover:underline underline-offset-4 decoration-2">Aktivitas</a>
+      <a href="#proyek" class="hover:underline underline-offset-4 decoration-2">Proyek</a>
+      <a href="#kontak" class="hover:underline underline-offset-4 decoration-2">Kontak</a>
+    </nav>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-5">
+
+    <!-- HERO -->
+    <section class="pt-10 pb-20 sm:pt-16">
+      <h1 id="name" class="text-6xl sm:text-8xl md:text-9xl font-extrabold tracking-tight leading-[0.9] break-words"></h1>
+      <p id="role" class="mt-8 inline-block bg-sun border-2 border-ink shadow-hardsm px-4 py-1.5 text-xl font-extrabold -rotate-2"></p>
+      <p id="bio" class="mt-8 max-w-xl text-xl leading-relaxed"></p>
+      <div class="mt-10 flex flex-wrap gap-4">
+        <a id="btn-github" target="_blank" rel="noopener"
+           class="bg-blue text-white border-2 border-ink shadow-hard px-6 py-3 text-lg font-extrabold transition hover:translate-x-[6px] hover:translate-y-[6px] hover:shadow-none">
+          Lihat GitHub
+        </a>
+        <a id="btn-email"
+           class="bg-white border-2 border-ink shadow-hard px-6 py-3 text-lg font-extrabold transition hover:translate-x-[6px] hover:translate-y-[6px] hover:shadow-none">
+          Kirim email
+        </a>
+      </div>
+    </section>
+
+    <!-- AKTIVITAS -->
+    <section id="aktivitas" class="pb-20 scroll-mt-6">
+      <h2 class="text-3xl sm:text-4xl font-extrabold mb-6">Aktivitas setahun terakhir</h2>
+
+      <div class="grid grid-cols-3 gap-3 sm:gap-5 mb-6">
+        <div class="bg-white border-2 border-ink shadow-hardsm p-4">
+          <p id="stat-repos" class="text-3xl sm:text-5xl font-extrabold">–</p>
+          <p class="text-sm sm:text-base mt-1">repositori publik</p>
+        </div>
+        <div class="bg-white border-2 border-ink shadow-hardsm p-4">
+          <p id="stat-followers" class="text-3xl sm:text-5xl font-extrabold">–</p>
+          <p class="text-sm sm:text-base mt-1">pengikut</p>
+        </div>
+        <div class="bg-white border-2 border-ink shadow-hardsm p-4">
+          <p id="stat-since" class="text-3xl sm:text-5xl font-extrabold">–</p>
+          <p class="text-sm sm:text-base mt-1">bergabung di GitHub</p>
+        </div>
+      </div>
+
+      <div class="bg-white border-2 border-ink shadow-hard p-4 sm:p-6 overflow-x-auto">
+        <img id="graph" alt="Grafik kontribusi GitHub setahun terakhir" class="min-w-[720px] w-full" loading="lazy">
+      </div>
+    </section>
+
+    <!-- KEAHLIAN -->
+    <section class="pb-20">
+      <h2 class="text-3xl sm:text-4xl font-extrabold mb-6">Alat yang saya pakai</h2>
+      <ul id="skills" class="flex flex-wrap gap-3"></ul>
+    </section>
+
+    <!-- PROYEK -->
+    <section id="proyek" class="pb-24 scroll-mt-6">
+      <h2 class="text-3xl sm:text-4xl font-extrabold mb-2">Proyek terbaru</h2>
+      <p class="mb-8 text-lg">Diambil langsung dari repositori GitHub saya, diurutkan dari yang terakhir diperbarui.</p>
+      <div id="repos" class="border-t-2 border-ink">
+        <p class="py-6 text-lg">Memuat proyek…</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- KONTAK -->
+  <footer id="kontak" class="bg-ink text-paper scroll-mt-0">
+    <div class="max-w-5xl mx-auto px-5 py-20">
+      <h2 class="text-4xl sm:text-6xl font-extrabold leading-tight max-w-2xl">Punya proyek atau ide? Ayo ngobrol.</h2>
+      <a id="footer-email" class="mt-8 inline-block text-2xl sm:text-4xl font-extrabold text-sun underline underline-offset-8 decoration-4 break-all"></a>
+      <ul id="links" class="mt-12 flex flex-wrap gap-x-8 gap-y-3 text-lg font-extrabold"></ul>
+      <p id="copyright" class="mt-16 text-sm opacity-70"></p>
+    </div>
+  </footer>
+
+  <script>
+    /* =========================================================
+       EDIT BAGIAN INI SAJA. Sisanya otomatis.
+       ========================================================= */
+    const CONFIG = {
+      Farez: "Farez",            // Farez GitHub kamu
+      name: "Muhammad Farez Nabil Chosy",
+      role: "Web developer",
+      bio: "Saya membangun aplikasi web yang cepat dan mudah dipakai. Saat ini sedang belajar membuat sistem yang lebih rapi dan mudah dirawat.",
+      email: "frsgaming589@gmail.com",
+      skills: ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Node.js", "Python", "MySQL", "Git", "Figma"],
+      links: [
+        { label: "GitHub",    url: "https://github.com/Farez" },
+        { label: "LinkedIn",  url: "https://linkedin.com/in/Farez" },
+        { label: "Instagram", url: "https://instagram.com/Farez" }
+      ]
+    };
+    /* ========================================================= */
+
+    const $ = (id) => document.getElementById(id);
+    const el = (tag, cls, text) => {
+      const n = document.createElement(tag);
+      if (cls) n.className = cls;
+      if (text !== undefined) n.textContent = text;
+      return n;
+    };
+    const fmtDate = (iso) =>
+      new Date(iso).toLocaleDateString("id-ID", { day: "numeric", month: "short", year: "numeric" });
+
+    // ---- Isi teks dasar
+    document.title = CONFIG.name + " | Portofolio";
+    $("brand").textContent = CONFIG.name;
+    $("name").textContent = CONFIG.name;
+    $("role").textContent = CONFIG.role;
+    $("bio").textContent = CONFIG.bio;
+    $("btn-github").href = "https://github.com/" + CONFIG.Farez;
+    $("btn-email").href = "mailto:" + CONFIG.email;
+    $("footer-email").href = "mailto:" + CONFIG.email;
+    $("footer-email").textContent = CONFIG.email;
+    $("copyright").textContent = "© " + new Date().getFullYear() + " " + CONFIG.name;
+    $("graph").src = "https://ghchart.rshah.org/2F6BFF/" + encodeURIComponent(CONFIG.Farez);
+
+    // ---- Keahlian
+    const tones = ["bg-sun", "bg-pink", "bg-white", "bg-blue text-white"];
+    CONFIG.skills.forEach((s, i) => {
+      $("skills").append(
+        el("li", tones[i % tones.length] + " border-2 border-ink shadow-hardsm px-4 py-2 text-lg font-extrabold", s)
+      );
+    });
+
+    // ---- Tautan sosial
+    CONFIG.links.forEach((l) => {
+      const li = el("li");
+      const a = el("a", "hover:text-sun underline underline-offset-4 decoration-2", l.label);
+      a.href = l.url; a.target = "_blank"; a.rel = "noopener";
+      li.append(a);
+      $("links").append(li);
+    });
+
+    // ---- Data GitHub
+    async function gh(path) {
+      const r = await fetch("https://api.github.com" + path);
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.json();
+    }
+
+    function showRepoMessage(msg) {
+      $("repos").replaceChildren(el("p", "py-6 text-lg", msg));
+    }
+
+    async function loadGitHub() {
+      if (CONFIG.Farez === "Farez") {
+        showRepoMessage("Isi Farez GitHub kamu di bagian CONFIG agar proyek muncul di sini.");
+        return;
+      }
+      const u = encodeURIComponent(CONFIG.Farez);
+
+      try {
+        const user = await gh("/users/" + u);
+        $("stat-repos").textContent = user.public_repos;
+        $("stat-followers").textContent = user.followers;
+        $("stat-since").textContent = new Date(user.created_at).getFullYear();
+      } catch (e) { /* statistik tetap "–" */ }
+
+      try {
+        const all = await gh("/users/" + u + "/repos?per_page=100&sort=pushed");
+        const skip = [CONFIG.Farez.toLowerCase(), CONFIG.Farez.toLowerCase() + ".github.io"];
+        const repos = all
+          .filter((r) => !r.fork && !skip.includes(r.name.toLowerCase()))
+          .sort((a, b) => new Date(b.pushed_at) - new Date(a.pushed_at))
+          .slice(0, 6);
+
+        if (!repos.length) { showRepoMessage("Belum ada repositori publik yang bisa ditampilkan."); return; }
+
+        const rows = repos.map((r) => {
+          const a = el("a", "grid md:grid-cols-[9rem_1fr_auto] gap-1 md:gap-6 items-baseline border-b-2 border-ink px-2 py-5 transition hover:bg-sun");
+          a.href = r.html_url; a.target = "_blank"; a.rel = "noopener";
+          a.append(el("span", "font-mono text-sm", fmtDate(r.pushed_at)));
+
+          const mid = el("span", "block");
+          mid.append(el("span", "block text-2xl font-extrabold", r.name));
+          mid.append(el("span", "block text-base mt-1 max-w-xl", r.description || "Belum ada deskripsi."));
+          a.append(mid);
+
+          const meta = [r.language, r.stargazers_count ? "★ " + r.stargazers_count : null].filter(Boolean).join("  ");
+          a.append(el("span", "font-mono text-sm", meta));
+          return a;
+        });
+        $("repos").replaceChildren(...rows);
+      } catch (e) {
+        showRepoMessage("Proyek belum bisa dimuat dari GitHub. Muat ulang halaman beberapa saat lagi.");
+      }
+    }
+    loadGitHub();
+  </script>
+</body>
+</html>
